@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<task id="require-hold-reason">
+  <title>Require a reason for every hold</title>
+  <shortdesc>Turn on Require hold reason so every warehouse user in your account must choose a reason when placing stock on hold.</shortdesc>
+  <taskbody>
+    <steps>
+      <step><cmd>Go to <menucascade><uicontrol>Settings</uicontrol><uicontrol>Inventory</uicontrol></menucascade>.</cmd></step>
+      <step><cmd>Click <b>Mandatory reason</b> and save.</cmd></step>
+    </steps>
+    <result><p>All existing holds without a reason are flagged for review.</p></result>
+  </taskbody>
+</task>

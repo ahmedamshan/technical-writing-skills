@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="verb-object">
+  <title>Verb object</title>
+  <shortdesc>What the user achieves and why it matters, in one or two sentences that stand alone.</shortdesc>
+  <prolog>
+    <metadata>
+      <audience type="administrator"/>
+    </metadata>
+  </prolog>
+  <taskbody>
+    <prereq>
+      <p>Permissions, settings that must be on, and data that must exist.</p>
+    </prereq>
+    <steps>
+      <step>
+        <cmd>Go to <menucascade><uicontrol>Menu</uicontrol><uicontrol>Page</uicontrol></menucascade>.</cmd>
+      </step>
+      <step>
+        <cmd>Select <uicontrol>Button</uicontrol>.</cmd>
+        <stepresult>What the user sees after this step.</stepresult>
+      </step>
+    </steps>
+    <result>
+      <p>What the user now sees or can do.</p>
+    </result>
+  </taskbody>
+</task>

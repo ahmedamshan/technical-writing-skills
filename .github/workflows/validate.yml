@@ -1,0 +1,33 @@
+name: Validate skills
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validate skill structure
+        run: python3 scripts/validate_skills.py
+
+      - name: Unit tests for the checkers
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Golden example passes its own checks
+        working-directory: skills/verified-feature-docs
+        run: |
+          python3 scripts/check_dita.py examples/golden/output/topics
+          python3 scripts/check_ledger.py examples/golden/output/ledger.md \
+            --topics examples/golden/output/topics \
+            --review examples/golden/output/review-package.md

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="feature-settings">
+  <title>Feature settings</title>
+  <shortdesc>The settings that control the feature, with their defaults and allowed values.</shortdesc>
+  <refbody>
+    <properties>
+      <prophead>
+        <proptypehd>Setting</proptypehd>
+        <propvaluehd>Default</propvaluehd>
+        <propdeschd>Description</propdeschd>
+      </prophead>
+      <property>
+        <proptype><uicontrol>Setting label</uicontrol></proptype>
+        <propvalue>Off</propvalue>
+        <propdesc>What the setting does and where it applies.</propdesc>
+      </property>
+    </properties>
+  </refbody>
+</reference>

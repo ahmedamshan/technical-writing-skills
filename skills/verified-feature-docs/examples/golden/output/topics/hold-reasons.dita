@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="hold-reasons">
+  <title>Hold reasons</title>
+  <shortdesc>Hold reasons record why stock is on hold in Harbor WMS, such as damage or a quality check, so you can report on held stock and act on it faster.</shortdesc>
+  <prolog>
+    <metadata>
+      <audience type="administrator"/>
+      <audience type="user"/>
+    </metadata>
+  </prolog>
+  <conbody>
+    <p>Administrators maintain a list of hold reasons for the account. Each reason has a short code and a description. When warehouse users place stock on hold, they can choose a reason from this list.</p>
+    <section id="requiring">
+      <title>Requiring a reason</title>
+      <p>Each site can require a reason for every new hold by turning on <uicontrol>Require hold reason</uicontrol>. The setting is off by default and applies only to the site where you turn it on. Holds placed before you turn it on keep no reason and don't need one.</p>
+    </section>
+    <section id="where-reasons-appear">
+      <title>Where hold reasons appear</title>
+      <p>The reason shows in the <uicontrol>Hold reason</uicontrol> column in <wintitle>Inventory Inquiry</wintitle>. It also shows in the stock's hold history.<draft-comment author="verified-feature-docs" disposition="open">L-09: hold history isn't changed in PR #883; the PR says it follows in HWMS-2431. Confirm it ships in the same release, or remove this sentence.</draft-comment></p>
+    </section>
+    <section id="deactivated-reasons">
+      <title>Deactivated reasons</title>
+      <p>When you deactivate a hold reason, warehouse users can no longer choose it for new holds. Holds that already use the reason keep it.</p>
+    </section>
+    <section id="allocation">
+      <title>Hold reasons and picking</title>
+      <p>Hold reasons don't change how holds work. Stock on hold is still not allocated to picks, whatever its reason.</p>
+    </section>
+  </conbody>
+</concept>

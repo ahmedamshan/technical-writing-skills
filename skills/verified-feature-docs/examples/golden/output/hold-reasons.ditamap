@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<!-- Proposed placement under Inventory > Holds in the existing map. -->
+<map>
+  <title>Hold reasons</title>
+  <topicref href="topics/hold-reasons.dita">
+    <topicref href="topics/define-hold-reasons.dita"/>
+    <topicref href="topics/require-hold-reason.dita"/>
+    <topicref href="topics/place-stock-on-hold.dita"/>
+  </topicref>
+</map>

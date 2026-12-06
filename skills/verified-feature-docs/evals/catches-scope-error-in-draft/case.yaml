@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: catches-scope-error-in-draft
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  The review finds that the setting applies per site, not account-wide; that the
+  UI label is "Require hold reason", not "Mandatory reason"; that existing holds are
+  not flagged (they keep no reason); and fixes style and markup issues. Each finding
+  cites its evidence.

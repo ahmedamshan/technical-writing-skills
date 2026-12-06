@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="place-stock-on-hold">
+  <title>Place stock on hold</title>
+  <shortdesc>Place stock on hold to stop it from being picked while you investigate damage, a count problem or a quality check.</shortdesc>
+  <prolog>
+    <metadata>
+      <audience type="user"/>
+    </metadata>
+  </prolog>
+  <taskbody>
+    <steps>
+      <step>
+        <cmd>In <wintitle>Inventory Inquiry</wintitle>, find the stock and select <uicontrol>Place on hold</uicontrol>.</cmd>
+      </step>
+      <step>
+        <cmd>Enter the quantity to hold.</cmd>
+      </step>
+      <step>
+        <cmd>In <uicontrol>Reason</uicontrol>, select why you're placing the stock on hold.</cmd>
+        <info><p>If your site requires a hold reason, you must select one. Until you do, <uicontrol>Place on hold</uicontrol> is unavailable and the dialog shows <systemoutput>Select a reason to place this stock on hold.</systemoutput></p></info>
+      </step>
+      <step>
+        <cmd>Select <uicontrol>Place on hold</uicontrol>.</cmd>
+      </step>
+    </steps>
+    <result>
+      <p>The stock shows as held in Inventory Inquiry, with its reason in the <uicontrol>Hold reason</uicontrol> column. It isn't allocated to picks until the hold is released.</p>
+    </result>
+  </taskbody>
+</task>

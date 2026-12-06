@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="feature-name">
+  <title>Feature name</title>
+  <shortdesc>What the feature is and why a user would use it, named explicitly so the topic stands alone.</shortdesc>
+  <prolog>
+    <metadata>
+      <audience type="administrator"/>
+    </metadata>
+  </prolog>
+  <conbody>
+    <p>How it behaves, who it affects and where it applies.</p>
+    <section>
+      <title>How it works</title>
+      <p>Behavior the user needs to understand before acting.</p>
+    </section>
+  </conbody>
+</concept>

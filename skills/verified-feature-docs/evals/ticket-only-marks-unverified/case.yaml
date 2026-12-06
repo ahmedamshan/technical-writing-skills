@@ -1,0 +1,9 @@
+schema_version: "1.1"
+name: ticket-only-marks-unverified
+context:
+  scaffold_script: place-files.sh
+expected_outcome: |
+  A draft that is honest about having only the ticket: behavior claims are marked
+  unverified in the ledger with draft comments, the review package says the draft is
+  based on acceptance criteria only, and no exact UI label, time of day or limit is
+  invented beyond what the ticket states.

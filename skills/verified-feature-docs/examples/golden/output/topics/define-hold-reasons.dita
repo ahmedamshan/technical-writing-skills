@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="define-hold-reasons">
+  <title>Define hold reasons</title>
+  <shortdesc>Create the list of hold reasons that warehouse users choose from when they place stock on hold in Harbor WMS, and deactivate reasons you no longer use.</shortdesc>
+  <prolog>
+    <metadata>
+      <audience type="administrator"/>
+    </metadata>
+  </prolog>
+  <taskbody>
+    <prereq>
+      <p>You need permission to manage inventory settings.</p>
+    </prereq>
+    <steps>
+      <step>
+        <cmd>Go to <menucascade><uicontrol>Settings</uicontrol><uicontrol>Inventory</uicontrol><uicontrol>Hold reasons</uicontrol></menucascade>.</cmd>
+      </step>
+      <step>
+        <cmd>Select <uicontrol>New reason</uicontrol>.</cmd>
+      </step>
+      <step>
+        <cmd>In <uicontrol>Code</uicontrol>, enter a short code of up to 10 characters.</cmd>
+        <info><p>Use codes your team will recognize in reports, such as <userinput>DMG</userinput> for damage.</p></info>
+      </step>
+      <step>
+        <cmd>In <uicontrol>Description</uicontrol>, enter a description of up to 40 characters.</cmd>
+        <info><draft-comment author="verified-feature-docs" disposition="open">L-03: code limits Description to 40 characters; AC1 says 50. Confirm before publishing.</draft-comment></info>
+      </step>
+      <step>
+        <cmd>Save the reason.</cmd>
+        <stepresult>The reason is available on the <wintitle>Place on hold</wintitle> dialog at every site.</stepresult>
+      </step>
+    </steps>
+    <result>
+      <p>Warehouse users can choose the reason when they place stock on hold. To stop offering a reason, select it and then select <uicontrol>Deactivate</uicontrol>. Holds that already use it keep it.</p>
+    </result>
+  </taskbody>
+</task>

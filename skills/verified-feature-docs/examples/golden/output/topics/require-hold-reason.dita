@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="require-hold-reason">
+  <title>Require a reason for every hold</title>
+  <shortdesc>Turn on Require hold reason for a site so warehouse users must choose a hold reason every time they place stock on hold there.</shortdesc>
+  <prolog>
+    <metadata>
+      <audience type="administrator"/>
+    </metadata>
+  </prolog>
+  <taskbody>
+    <prereq>
+      <ul>
+        <li>You need permission to manage inventory settings.</li>
+        <li>Define at least one hold reason first. Otherwise warehouse users at the site can't place stock on hold.</li>
+      </ul>
+    </prereq>
+    <context>
+      <p>The setting is off by default. It applies only to the site you change, so you can turn it on one site at a time.</p>
+    </context>
+    <steps>
+      <step>
+        <cmd>Go to <menucascade><uicontrol>Settings</uicontrol><uicontrol>Inventory</uicontrol></menucascade> for the site.</cmd>
+      </step>
+      <step>
+        <cmd>Turn on <uicontrol>Require hold reason</uicontrol>.</cmd>
+      </step>
+      <step>
+        <cmd>Save the settings.</cmd>
+      </step>
+    </steps>
+    <result>
+      <p>At this site, the <wintitle>Place on hold</wintitle> dialog shows a required <uicontrol>Reason</uicontrol> list. Holds placed before you turned on the setting are not changed.</p>
+    </result>
+  </taskbody>
+</task>
