@@ -2,6 +2,12 @@
 
 All notable changes to the skills in this repository. Versions follow [Semantic Versioning](https://semver.org/): a change to a skill's output contract or ledger format is a major version.
 
+## [Unreleased]
+
+### Added
+
+- Website and PDF versions of the golden example, built from its DITA topics with DITA Open Toolkit and published with GitHub Actions. The skill itself hasn't changed.
+
 ## [1.0.0] - 2026-12-06
 
 ### Added

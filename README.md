@@ -65,7 +65,8 @@ skills/verified-feature-docs/
 └── evals/                      # Test cases: conflict handling, ticket-only drafts, reviewing a draft
 scripts/validate_skills.py      # Front matter, size and link checks for every skill
 tests/test_checkers.py          # Unit tests for both checkers
-.github/workflows/validate.yml  # CI: runs all of the above on every push and pull request
+site/                           # Styles and build script for the example's website and PDF
+.github/workflows/validate.yml  # CI: runs the checks, and builds and publishes the example
 ```
 
 ## The golden example
@@ -78,7 +79,9 @@ tests/test_checkers.py          # Unit tests for both checkers
 | The ticket promises hold history; the PR doesn't include it | Claim marked unverified with a draft comment (L-09) |
 | An acceptance criterion is internal telemetry | Excluded on purpose with a reason (L-15) |
 
-Start with `output/review-package.md` to see what a reviewer gets.
+**Read the topics:** [website](https://ahmedamshan.github.io/technical-writing-skills/) or [PDF](https://ahmedamshan.github.io/technical-writing-skills/hold-reasons.pdf). Both are built from the same DITA source, and the open questions are highlighted.
+
+To see what a reviewer gets, start with `output/review-package.md`.
 
 ## Install
 
