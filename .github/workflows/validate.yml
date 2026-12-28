@@ -31,3 +31,51 @@ jobs:
           python3 scripts/check_ledger.py examples/golden/output/ledger.md \
             --topics examples/golden/output/topics \
             --review examples/golden/output/review-package.md
+
+  build-example:
+    name: Build the DITA example
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      DITA_OT_VERSION: 4.4.2
+      DITA_OT_SHA256: 9b2b2a1d883cf25eb690eb7fa2386d37c04ce4fd55f606dd853660c45d18c3a3
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-java@v5
+        with:
+          distribution: temurin
+          java-version: 21
+
+      - name: Install DITA Open Toolkit
+        working-directory: ${{ runner.temp }}
+        run: |
+          curl -sSfLo dita-ot.zip "https://github.com/dita-ot/dita-ot/releases/download/$DITA_OT_VERSION/dita-ot-$DITA_OT_VERSION.zip"
+          echo "$DITA_OT_SHA256  dita-ot.zip" | sha256sum --check
+          unzip -q dita-ot.zip
+
+      - name: Build the website and PDF
+        run: DITA="${{ runner.temp }}/dita-ot-$DITA_OT_VERSION/bin/dita" site/build.sh _site
+
+      - if: github.event_name == 'push'
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: _site
+
+  publish-example:
+    name: Publish the DITA example
+    if: github.event_name == 'push'
+    needs: [validate, build-example]
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5
